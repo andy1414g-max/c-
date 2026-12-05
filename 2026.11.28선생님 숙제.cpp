@@ -4,48 +4,59 @@
 //{
 //	int num1, num2;
 //	int num3 = 0;
-//	printf("½ÃÀÛ °ª ==>");
-//	scanf("%d",&num1);
-//	printf("³¡ °ª ==>");
+//	printf("ì‹œì‘ ê°’ ==>");
+//	scanf("%d", &num1);
+//	printf("ë ê°’ ==>");
 //	scanf("%d", &num2);
-//	while (1)
-//	{	
-//		if (num1 < num2)
-//		{
-//			num1++;
-//			if (num1 % 2 != 0) {
-//				num3 = num1 + num3;
-//				printf("%d ", num3);
-//			}
-//			
-//			if (num1 != num2) {
-//				num3 = 0;	continue;
-//			}
-//			break;
-//		}
-//		else if (num1 > num2)
-//		{
-//			num2++;
-//			if (num2 % 2 != 0) {
-//				num3 = num2 + num3;
-//				printf("%d ", num3);
-//			}
-//
-//			if (num1 != num2) {
-//				num3 = 0;	continue;
-//			}
-//			break;
-//		}
-//
+//	int end;
+//	int start;
+//	if (num1 < num2) {
+//		start = num1;
+//		end = num2;
 //	}
+//	else {
+//		start = num2;
+//		end = num1;
+//	}
+//
+//
+//	while (start <= end)
+//	{
+//		if (start % 2 != 0)
+//		{
+//			printf("%d ", start);
+//			//start++;
+//			//continue;
+//		}
+//		start++;
+//	}
+//
 //	return 0;
-// }
+//}
+//
+//
+//
+//
+//	//while (1)
+//	//{	
+//	//		if (start % 2 != 0) {
+//	//			num3 = start + num3;
+//	//			printf("%d ", num3);
+//	//			start++;}
+//	//		if (start != end) {
+//	//			num3 = 0;	continue;
+//	//		}
+//	//		break;
+//
+//	//}
+//	//return 0;
+// //}
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 int main()
 {
 	int num, num1,a=0,b=1;
-	printf("¼ıÀÚ¸¦ ¿©·¯ °³ ÀÔ·Â :");
+	printf("ìˆ«ìë¥¼ ì—¬ëŸ¬ ê°œ ì…ë ¥ :");
 	scanf("%d", &num);
 	num1 = num;
 	while (num) {
